@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- Primary SEO Meta Tags -->
+<title>Blush Rush Beauty Salon Karachi | Best Hair, Skin, Bridal & Makeup Studio</title>
+<meta name="description" content="Blush Rush is a premium beauty salon in Karachi offering bridal makeup, hair styling, facials, skin care, nails, threading, hair color, and party makeup. Visit our salon for an elegant glow-up experience." />
+<meta name="keywords" content="beauty salon Karachi, best salon in Karachi, bridal makeup Karachi, Blush Rush, hair salon Karachi, makeup artist Karachi, facial Karachi, nail salon Karachi, ladies salon Karachi, skin care Karachi, party makeup, hair color Karachi" />
+<meta name="author" content="Blush Rush Beauty Salon" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://blushrush.pk/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Blush Rush Beauty Salon Karachi" />
+<meta property="og:description" content="Premium beauty salon in Karachi. Bridal makeup, hair, skin, and nail care by certified beauty experts." />
+<meta property="og:url" content="https://blushrush.pk/" />
+<meta property="og:locale" content="en_PK" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Blush Rush Beauty Salon Karachi" />
+<meta name="twitter:description" content="Premium beauty salon in Karachi. Bridal makeup, hair, skin, and nail care." />
+
+<!-- Geo Tags for local SEO -->
+<meta name="geo.region" content="PK-SD" />
+<meta name="geo.placename" content="Karachi" />
+<meta name="geo.position" content="24.8607;67.0011" />
+<meta name="ICBM" content="24.8607, 67.0011" />
+
+<!-- Schema.org Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Blush Rush Beauty Salon",
+  "image": "https://blushrush.pk/logo.png",
+  "url": "https://blushrush.pk",
+  "telephone": "+92-300-1234567",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Main Tariq Road",
+    "addressLocality": "Karachi",
+    "addressRegion": "Sindh",
+    "postalCode": "75400",
+    "addressCountry": "PK"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 24.8607,
+    "longitude": 67.0011
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "11:00",
+    "closes": "21:00"
+  }],
+  "sameAs": [
+    "https://instagram.com/blushrush",
+    "https://facebook.com/blushrush"
+  ]
+}
+</script>
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          display: ['"Playfair Display"', 'serif'],
+          body: ['"Inter"', 'sans-serif'],
+          script: ['"Dancing Script"', 'cursive']
+        },
+        colors: {
+          blush: {
+            50: '#fdf6f3',
+            100: '#fbeae4',
+            200: '#f6d0c4',
+            300: '#eea892',
+            400: '#e07d61',
+            500: '#cc5a3d',
+            600: '#b54530'
+          },
+          cream: '#fdfaf6'
+        }
+      }
+    }
+  }
+</script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+<!-- Icons -->
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #fdfaf6;
+    color: #2a1f1c;
+    overflow-x: hidden;
+  }
+  .font-display { font-family: 'Playfair Display', serif; }
+  .font-script { font-family: 'Dancing Script', cursive; }
+
+  /* Gradient text */
+  .text-gradient {
+    background: linear-gradient(135deg, #cc5a3d 0%, #e07d61 50%, #eea892 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Floating petals */
+  .petal {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    background: radial-gradient(circle at 30% 30%, #f6d0c4, #e07d61);
+    border-radius: 80% 0 80% 0;
+    opacity: 0.6;
+    animation: floatPetal linear infinite;
+    pointer-events: none;
+  }
+  @keyframes floatPetal {
+    0% { transform: translateY(-10vh) rotate(0deg); opacity: 0; }
+    10% { opacity: 0.7; }
+    100% { transform: translateY(110vh) rotate(720deg); opacity: 0; }
+  }
+
+  /* Reveal animation */
+  .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Glow button */
+  .btn-glow {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.35s ease;
+  }
+  .btn-glow::before {
+    content: '';
+    position: absolute;
+    top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: linear-gradient(120deg, transparent, rgba(255,255,255,0.5), transparent);
+    transition: left 0.6s ease;
+  }
+  .btn-glow:hover::before { left: 100%; }
+  .btn-glow:hover { transform: translateY(-3px); box-shadow: 0 15px 35px -10px rgba(204,90,61,0.5); }
+
+  /* Service card hover */
+  .service-card {
+    transition: transform 0.5s cubic-bezier(.2,.8,.2,1), box-shadow 0.5s;
+    background: linear-gradient(180deg, #ffffff 0%, #fdf6f3 100%);
+  }
+  .service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 50px -15px rgba(204,90,61,0.25);
+  }
+  .service-card .icon-wrap {
+    transition: transform 0.5s cubic-bezier(.2,.8,.2,1);
+  }
+  .service-card:hover .icon-wrap {
+    transform: rotate(-8deg) scale(1.1);
+  }
+
+  /* Pulse decorative ring */
+  .pulse-ring {
+    animation: pulseRing 3s ease-in-out infinite;
+  }
+  @keyframes pulseRing {
+    0%, 100% { transform: scale(1); opacity: 0.4; }
+    50% { transform: scale(1.1); opacity: 0.7; }
+  }
+
+  /* Hero blob */
+  .blob {
+    animation: blobMorph 12s ease-in-out infinite;
+  }
+  @keyframes blobMorph {
+    0%, 100% { border-radius: 42% 58% 70% 30% / 45% 30% 70% 55%; }
+    33% { border-radius: 60% 40% 30% 70% / 60% 45% 55% 40%; }
+    66% { border-radius: 35% 65% 55% 45% / 40% 60% 40% 60%; }
+  }
+
+  /* Nav underline */
+  .nav-link { position: relative; }
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0; bottom: -4px;
+    width: 0; height: 2px;
+    background: #cc5a3d;
+    transition: width 0.3s ease;
+  }
+  .nav-link:hover::after { width: 100%; }
+
+  /* Gallery zoom */
+  .gallery-item { overflow: hidden; border-radius: 1rem; }
+  .gallery-item img { transition: transform 0.7s ease; }
+  .gallery-item:hover img { transform: scale(1.1); }
+
+  /* Star rating input */
+  .star-input { cursor: pointer; transition: transform 0.2s; }
+  .star-input:hover { transform: scale(1.2); }
+
+  /* Mobile menu */
+  .mobile-menu { transition: max-height 0.4s ease; max-height: 0; overflow: hidden; }
+  .mobile-menu.open { max-height: 400px; }
+
+  /* Decorative shimmer divider */
+  .divider {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #e07d61, transparent);
+    width: 100px;
+    margin: 0 auto;
+  }
+
+  /* Fade up keyframe for hero items */
+  .fade-up { animation: fadeUp 1s ease forwards; opacity: 0; }
+  .fade-up.delay-1 { animation-delay: 0.2s; }
+  .fade-up.delay-2 { animation-delay: 0.4s; }
+  .fade-up.delay-3 { animation-delay: 0.6s; }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body class="font-body">
+
+<!-- NAV -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-cream/80 backdrop-blur-md">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-2">
+      <div class="w-10 h-10 rounded-full bg-gradient-to-br from-blush-400 to-blush-600 flex items-center justify-center text-white font-display text-xl shadow-lg">B</div>
+      <div class="leading-tight">
+        <div class="font-display text-xl text-blush-600 font-bold">Blush Rush</div>
+        <div class="text-[10px] tracking-[0.25em] text-blush-400 uppercase">Beauty Salon</div>
+      </div>
+    </a>
+
+    <ul class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-700">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#why" class="nav-link">Why Us</a></li>
+      <li><a href="#reviews" class="nav-link">Reviews</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="hidden md:inline-block btn-glow bg-gradient-to-r from-blush-500 to-blush-400 text-white px-5 py-2.5 rounded-full text-sm font-medium shadow-md">Book Now</a>
+
+    <button id="menuBtn" class="md:hidden text-blush-600" aria-label="Menu">
+      <i data-lucide="menu" class="w-7 h-7"></i>
+    </button>
+  </div>
+  <div id="mobileMenu" class="mobile-menu md:hidden bg-cream border-t border-blush-100">
+    <ul class="flex flex-col p-6 gap-4 text-stone-700">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#contact" class="bg-blush-500 text-white px-5 py-2 rounded-full text-center">Book Now</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden">
+  <!-- background decorative blobs -->
+  <div class="absolute top-20 -left-20 w-96 h-96 bg-blush-100 blob opacity-60"></div>
+  <div class="absolute bottom-10 -right-20 w-[28rem] h-[28rem] bg-blush-200/50 blob opacity-50" style="animation-delay:-4s"></div>
+
+  <!-- floating petals container -->
+  <div id="petals" class="absolute inset-0 pointer-events-none"></div>
+
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center relative z-10">
+    <div>
+      <span class="fade-up inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/70 backdrop-blur border border-blush-200 text-blush-600 text-xs font-medium tracking-wider uppercase shadow-sm">
+        <span class="w-2 h-2 rounded-full bg-blush-500 pulse-ring"></span> Premium Beauty Studio · Karachi
+      </span>
+
+      <h1 class="fade-up delay-1 mt-6 font-display text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-stone-800">
+        Where Beauty<br/>
+        <span class="text-gradient">Blooms & Shines</span>
+        <span class="font-script text-blush-500 block text-3xl md:text-4xl mt-3">— elegantly yours</span>
+      </h1>
+
+      <p class="fade-up delay-2 mt-6 text-lg text-stone-600 max-w-lg leading-relaxed">
+        Step into <strong class="text-blush-600">Blush Rush</strong> — a calm, luxury beauty escape in the heart of Karachi.
+        From flawless bridal looks to everyday self-care, our certified experts craft beauty that feels like <em>you</em>, only brighter.
+      </p>
+
+      <div class="fade-up delay-3 mt-8 flex flex-wrap gap-4">
+        <a href="#contact" class="btn-glow bg-gradient-to-r from-blush-500 to-blush-400 text-white px-7 py-3.5 rounded-full font-medium shadow-lg flex items-center gap-2">
+          Book Appointment <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+        <a href="#services" class="px-7 py-3.5 rounded-full border-2 border-blush-300 text-blush-600 font-medium hover:bg-blush-50 transition">
+          Explore Services
+        </a>
+      </div>
+
+      <div class="fade-up delay-3 mt-10 flex items-center gap-6 text-sm text-stone-600">
+        <div class="flex items-center gap-2"><i data-lucide="shield-check" class="w-5 h-5 text-blush-500"></i> Hygiene Certified</div>
+        <div class="flex items-center gap-2"><i data-lucide="sparkles" class="w-5 h-5 text-blush-500"></i> Premium Products</div>
+      </div>
+    </div>
+
+    <!-- Right Visual: Decorative accessory composition -->
+    <div class="relative h-[500px] hidden lg:block">
+      <!-- Outer pulse ring -->
+      <div class="absolute inset-0 m-auto w-80 h-80 rounded-full border-2 border-dashed border-blush-300 pulse-ring"></div>
+      <div class="absolute inset-0 m-auto w-96 h-96 rounded-full border border-blush-200 animate-pulse"></div>
+
+      <!-- Center main image (accessory) -->
+      <div class="absolute inset-0 m-auto w-72 h-72 rounded-full overflow-hidden shadow-2xl border-8 border-white">
+        <img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=600&q=80" alt="Luxury beauty accessories" class="w-full h-full object-cover" loading="lazy"/>
+      </div>
+
+      <!-- Floating tiles -->
+      <div class="absolute top-6 right-6 bg-white p-3 rounded-2xl shadow-xl rotate-6 animate-bounce" style="animation-duration:4s">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-xl bg-blush-100 flex items-center justify-center">
+            <i data-lucide="flower-2" class="w-6 h-6 text-blush-500"></i>
+          </div>
+          <div>
+            <div class="text-xs text-stone-500">Today</div>
+            <div class="font-semibold text-sm">Bridal Glow</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="absolute bottom-10 left-0 bg-white p-3 rounded-2xl shadow-xl -rotate-6 animate-bounce" style="animation-duration:5s; animation-delay:-2s">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-xl bg-blush-100 flex items-center justify-center">
+            <i data-lucide="scissors" class="w-6 h-6 text-blush-500"></i>
+          </div>
+          <div>
+            <div class="text-xs text-stone-500">Trending</div>
+            <div class="font-semibold text-sm">Hair Styling</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="absolute top-1/2 -left-4 bg-white px-4 py-2 rounded-full shadow-xl">
+        <span class="font-script text-blush-500 text-xl">Glow Up ✨</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-24 relative">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+    <div class="reveal relative">
+      <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=80" alt="Beauty salon accessories and products" class="w-full h-[450px] object-cover" loading="lazy"/>
+      </div>
+      <div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-2xl shadow-2xl border border-blush-100 max-w-[200px]">
+        <i data-lucide="award" class="w-8 h-8 text-blush-500 mb-2"></i>
+        <div class="font-display text-lg font-bold text-stone-800">Certified Experts</div>
+        <div class="text-xs text-stone-500 mt-1">Trained, polished & passionate beauty artists.</div>
+      </div>
+      <!-- decorative circle -->
+      <div class="absolute -top-8 -left-8 w-32 h-32 rounded-full border-2 border-dashed border-blush-300 -z-10 pulse-ring"></div>
+    </div>
+
+    <div class="reveal">
+      <span class="font-script text-2xl text-blush-500">about us</span>
+      <h2 class="font-display text-4xl md:text-5xl font-bold mt-2 leading-tight text-stone-800">
+        A Sanctuary of <span class="text-gradient">Beauty & Calm</span>
+      </h2>
+      <div class="divider my-6 ml-0"></div>
+      <p class="text-stone-600 leading-relaxed mb-4">
+        Blush Rush is more than a salon — it's a feeling. Nestled in Karachi, our studio blends modern beauty techniques with a warm, welcoming touch. Every detail, from soft lighting to premium imported products, is curated to make you feel pampered from the moment you walk in.
+      </p>
+      <p class="text-stone-600 leading-relaxed mb-6">
+        Whether you're prepping for your big day, refreshing your everyday look, or simply giving yourself the love you deserve — we make every visit feel special.
+      </p>
+
+      <div class="grid grid-cols-2 gap-4">
+        <div class="flex items-start gap-3">
+          <div class="w-10 h-10 rounded-full bg-blush-100 flex items-center justify-center flex-shrink-0">
+            <i data-lucide="leaf" class="w-5 h-5 text-blush-500"></i>
+          </div>
+          <div>
+            <div class="font-semibold text-stone-800">Skin-Safe Products</div>
+            <div class="text-xs text-stone-500">Cruelty-free & dermatologist-approved.</div>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <div class="w-10 h-10 rounded-full bg-blush-100 flex items-center justify-center flex-shrink-0">
+            <i data-lucide="heart" class="w-5 h-5 text-blush-500"></i>
+          </div>
+          <div>
+            <div class="font-semibold text-stone-800">Personalized Care</div>
+            <div class="text-xs text-stone-500">Every look tailored to your style.</div>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <div class="w-10 h-10 rounded-full bg-blush-100 flex items-center justify-center flex-shrink-0">
+            <i data-lucide="sparkles" class="w-5 h-5 text-blush-500"></i>
+          </div>
+          <div>
+            <div class="font-semibold text-stone-800">Clean & Hygienic</div>
+            <div class="text-xs text-stone-500">Sanitised tools, fresh environment.</div>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <div class="w-10 h-10 rounded-full bg-blush-100 flex items-center justify-center flex-shrink-0">
+            <i data-lucide="clock" class="w-5 h-5 text-blush-500"></i>
+          </div>
+          <div>
+            <div class="font-semibold text-stone-800">Open Daily</div>
+            <div class="text-xs text-stone-500">11:00 AM — 9:00 PM</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-24 bg-gradient-to-b from-blush-50/50 to-cream relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16 reveal">
+      <span class="font-script text-2xl text-blush-500">our services</span>
+      <h2 class="font-display text-4xl md:text-5xl font-bold mt-2 text-stone-800">
+        Crafted For Your <span class="text-gradient">Best Self</span>
+      </h2>
+      <div class="divider my-6"></div>
+      <p class="max-w-2xl mx-auto text-stone-600">
+        From luxurious bridal makeovers to soothing skincare rituals, every service at Blush Rush is designed to enhance your natural beauty.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- service card template -->
+      <div class="service-card reveal p-8 rounded-3xl border border-blush-100">
+        <div class="icon-wrap w-16 h-16 rounded-2xl bg-gradient-to-br from-blush-100 to-blush-200 flex items-center justify-center mb-5">
+          <i data-lucide="flower-2" class="w-8 h-8 text-blush-600"></i>
+        </div>
+        <h3 class="font-display text-2xl font-bold text-stone-800 mb-2">Bridal Makeover</h3>
+        <p class="text-stone-600 text-sm leading-relaxed">Mehndi, Nikkah, Barat & Walima — complete bridal packages with HD makeup, hairstyling, drape & skin prep for your dream day.</p>
+      </div>
+
+      <div class="service-card reveal p-8 rounded-3xl border border-blush-100">
+        <div class="icon-wrap w-16 h-16 rounded-2xl bg-gradient-to-br from-blush-100 to-blush-200 flex items-center justify-center mb-5">
+          <i data-lucide="brush" class="w-8 h-8 text-blush-600"></i>
+        </div>
+        <h3 class="font-display text-2xl font-bold text-stone-800 mb-2">Party Makeup</h3>
+        <p class="text-stone-600 text-sm leading-relaxed">Glam, soft, dewy or bold — long-lasting party looks using premium brands like MAC, Huda Beauty & Charlotte Tilbury.</p>
+      </div>
+
+      <div class="service-card reveal p-8 rounded-3xl border border-blush-100">
+        <div class="icon-wrap w-16 h-16 rounded-2xl bg-gradient-to-br from-blush-100 to-blush-200 flex items-center justify-center mb-5">
+          <i data-lucide="scissors" class="w-8 h-8 text-blush-600"></i>
+        </div>
+        <h3 class="font-display text-2xl font-bold text-stone-800 mb-2">Hair Styling & Cut</h3>
+        <p class="text-stone-600 text-sm leading-relaxed">Modern cuts, blow-dry, curls, ironing, hair spa & deep nourishment treatments to bring your hair back to life.</p>
+      </div>
+
+      <div class="service-card reveal p-8 rounded-3xl border border-blush-100">
+        <div class="icon-wrap w-16 h-16 rounded-2xl bg-gradient-to-br from-blush-100 to-blush-200 flex items-center justify-center mb-5">
+          <i data-lucide="palette" class="w-8 h-8 text-blush-600"></i>
+        </div>
+        <h3 class="font-display text-2xl font-bold text-stone-800 mb-2">Hair Color</h3>
+        <p class="text-stone-600 text-sm leading-relaxed">Global color, highlights, balayage, ombré & root touch-ups using ammonia-free, salon-grade color systems.</p>
+      </div>
+
+      <div class="service-card reveal p-8 rounded-3xl border border-blush-100">
+        <div class="icon-wrap w-16 h-16 rounded-2xl bg-gradient-to-br from-blush-100 to-blush-200 flex items-center justify-center mb-5">
+          <i data-lucide="droplets" class="w-8 h-8 text-blush-600"></i>
+        </div>
+        <h3 class="font-display text-2xl font-bold text-stone-800 mb-2">Facials & Skin Care</h3>
+        <p class="text-stone-600 text-sm leading-relaxed">Hydra-facials, gold facial, whitening, acne treatment & customized skin therapies tailored to your skin type.</p>
+      </div>
+
+      <div class="service-card reveal p-8 rounded-3xl border border-blush-100">
+        <div class="icon-wrap w-16 h-16 rounded-2xl bg-gradient-to-br from-blush-100 to-blush-200 flex items-center justify-center mb-5">
+          <i data-lucide="hand" class="w-8 h-8 text-blush-600"></i>
+        </div>
+        <h3 class="font-display text-2xl font-bold text-stone-800 mb-2">Mani-Pedi & Nails</h3>
+        <p class="text-stone-600 text-sm leading-relaxed">Classic & spa manicure, pedicure, gel polish, nail art & extensions in trending designs & long-stay colors.</p>
+      </div>
+
+      <div class="service-card reveal p-8 rounded-3xl border border-blush-100">
+        <div class="icon-wrap w-16 h-16 rounded-2xl bg-gradient-to-br from-blush-100 to-blush-200 flex items-center justify-center mb-5">
+          <i data-lucide="sparkle" class="w-8 h-8 text-blush-600"></i>
+        </div>
+        <h3 class="font-display text-2xl font-bold text-stone-800 mb-2">Threading & Waxing</h3>
+        <p class="text-stone-600 text-sm leading-relaxed">Precise eyebrow shaping, upper lip, full face threading & full body waxing with gentle, skin-friendly waxes.</p>
+      </div>
+
+      <div class="service-card reveal p-8 rounded-3xl border border-blush-100">
+        <div class="icon-wrap w-16 h-16 rounded-2xl bg-gradient-to-br from-blush-100 to-blush-200 flex items-center justify-center mb-5">
+          <i data-lucide="gem" class="w-8 h-8 text-blush-600"></i>
+        </div>
+        <h3 class="font-display text-2xl font-bold text-stone-800 mb-2">Bleach & Polishing</h3>
+        <p class="text-stone-600 text-sm leading-relaxed">Instant glow, deep-pore cleansing & whitening polishing sessions for face, neck, hands & feet.</p>
+      </div>
+
+      <div class="service-card reveal p-8 rounded-3xl border border-blush-100">
+        <div class="icon-wrap w-16 h-16 rounded-2xl bg-gradient-to-br from-blush-100 to-blush-200 flex items-center justify-center mb-5">
+          <i data-lucide="heart" class="w-8 h-8 text-blush-600"></i>
+        </div>
+        <h3 class="font-display text-2xl font-bold text-stone-800 mb-2">Pre-Bridal Packages</h3>
+        <p class="text-stone-600 text-sm leading-relaxed">Multi-session bridal prep — skin, hair, hands & feet routines starting 1 to 3 months before your big day.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why" class="py-24">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+    <div class="reveal order-2 lg:order-1">
+      <span class="font-script text-2xl text-blush-500">why blush rush?</span>
+      <h2 class="font-display text-4xl md:text-5xl font-bold mt-2 leading-tight text-stone-800">
+        The Difference Is In The <span class="text-gradient">Details</span>
+      </h2>
+      <div class="divider my-6 ml-0"></div>
+
+      <div class="space-y-5 mt-8">
+        <div class="flex gap-4 items-start p-4 rounded-2xl hover:bg-blush-50 transition">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-blush-400 to-blush-600 flex items-center justify-center text-white font-display font-bold flex-shrink-0">01</div>
+          <div>
+            <h4 class="font-semibold text-stone-800 mb-1">Expert Beauty Artists</h4>
+            <p class="text-sm text-stone-600">Internationally trained team that stays updated with the latest trends, techniques & products.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 items-start p-4 rounded-2xl hover:bg-blush-50 transition">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-blush-400 to-blush-600 flex items-center justify-center text-white font-display font-bold flex-shrink-0">02</div>
+          <div>
+            <h4 class="font-semibold text-stone-800 mb-1">Premium Products Only</h4>
+            <p class="text-sm text-stone-600">We use authentic, branded cosmetics that are gentle on your skin and long-lasting on the look.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 items-start p-4 rounded-2xl hover:bg-blush-50 transition">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-blush-400 to-blush-600 flex items-center justify-center text-white font-display font-bold flex-shrink-0">03</div>
+          <div>
+            <h4 class="font-semibold text-stone-800 mb-1">Calm, Private Setting</h4>
+            <p class="text-sm text-stone-600">A peaceful, women-only environment where your comfort & privacy come first.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 items-start p-4 rounded-2xl hover:bg-blush-50 transition">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-blush-400 to-blush-600 flex items-center justify-center text-white font-display font-bold flex-shrink-0">04</div>
+          <div>
+            <h4 class="font-semibold text-stone-800 mb-1">Honest Consultation</h4>
+            <p class="text-sm text-stone-600">No upselling. We recommend only what truly suits your skin, hair & occasion.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Accessories Gallery (NO people photos) -->
+    <div class="reveal order-1 lg:order-2 grid grid-cols-2 gap-4">
+      <div class="gallery-item h-48">
+        <img src="https://images.unsplash.com/photo-1522335789203-aaa6f3d5b5b3?w=500&q=80" alt="Makeup brushes set" class="w-full h-full object-cover" loading="lazy"/>
+      </div>
+      <div class="gallery-item h-64">
+        <img src="https://images.unsplash.com/photo-1583241800698-9c0a14e8b0a7?w=500&q=80" alt="Skincare essentials" class="w-full h-full object-cover" loading="lazy"/>
+      </div>
+      <div class="gallery-item h-64">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500&q=80" alt="Lipstick collection" class="w-full h-full object-cover" loading="lazy"/>
+      </div>
+      <div class="gallery-item h-48">
+        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=500&q=80" alt="Nail polish bottles" class="w-full h-full object-cover" loading="lazy"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS (Real-time, localStorage based) -->
+<section id="reviews" class="py-24 bg-gradient-to-b from-cream to-blush-50/40">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-12 reveal">
+      <span class="font-script text-2xl text-blush-500">share your experience</span>
+      <h2 class="font-display text-4xl md:text-5xl font-bold mt-2 text-stone-800">
+        Real Reviews From <span class="text-gradient">Real Visitors</span>
+      </h2>
+      <div class="divider my-6"></div>
+      <p class="max-w-2xl mx-auto text-stone-600">
+        Visited Blush Rush? We'd love to hear from you. Reviews are posted live by our valued clients — your voice helps others discover their glow.
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-10">
+      <!-- Review form -->
+      <div class="reveal bg-white p-8 rounded-3xl shadow-xl border border-blush-100">
+        <h3 class="font-display text-2xl font-bold text-stone-800 mb-1">Leave a Review</h3>
+        <p class="text-sm text-stone-500 mb-6">Your feedback means everything to us.</p>
+
+        <form id="reviewForm" class="space-y-4">
+          <div>
+            <label class="text-sm font-medium text-stone-700">Your Name</label>
+            <input required type="text" name="name" class="mt-1 w-full px-4 py-3 rounded-xl border border-blush-100 bg-blush-50/40 focus:outline-none focus:ring-2 focus:ring-blush-300 focus:bg-white transition" placeholder="e.g. Ayesha K." />
+          </div>
+          <div>
+            <label class="text-sm font-medium text-stone-700">Rating</label>
+            <div id="ratingInput" class="flex gap-2 mt-2" data-rating="0">
+              <i data-lucide="star" class="star-input w-8 h-8 text-stone-300" data-value="1"></i>
+              <i data-lucide="star" class="star-input w-8 h-8 text-stone-300" data-value="2"></i>
+              <i data-lucide="star" class="star-input w-8 h-8 text-stone-300" data-value="3"></i>
+              <i data-lucide="star" class="star-input w-8 h-8 text-stone-300" data-value="4"></i>
+              <i data-lucide="star" class="star-input w-8 h-8 text-stone-300" data-value="5"></i>
+            </div>
+          </div>
+          <div>
+            <label class="text-sm font-medium text-stone-700">Your Review</label>
+            <textarea required name="message" rows="4" class="mt-1 w-full px-4 py-3 rounded-xl border border-blush-100 bg-blush-50/40 focus:outline-none focus:ring-2 focus:ring-blush-300 focus:bg-white transition resize-none" placeholder="Tell us about your experience..."></textarea>
+          </div>
+          <button type="submit" class="btn-glow w-full bg-gradient-to-r from-blush-500 to-blush-400 text-white py-3.5 rounded-xl font-medium shadow-lg flex items-center justify-center gap-2">
+            <i data-lucide="send" class="w-4 h-4"></i> Post Review
+          </button>
+          <p class="text-[11px] text-stone-400 text-center">* Reviews are stored locally on your browser as a live demo.</p>
+        </form>
+      </div>
+
+      <!-- Reviews list -->
+      <div>
+        <div class="flex items-center justify-between mb-4 reveal">
+          <h3 class="font-display text-2xl font-bold text-stone-800">Visitor Reviews</h3>
+          <span id="reviewCount" class="text-sm text-stone-500"></span>
+        </div>
+        <div id="reviewsList" class="space-y-4 max-h-[500px] overflow-y-auto pr-2">
+          <!-- reviews injected -->
+        </div>
+        <div id="noReviews" class="hidden bg-white p-8 rounded-3xl shadow border border-blush-100 text-center">
+          <i data-lucide="message-circle-heart" class="w-12 h-12 text-blush-300 mx-auto mb-3"></i>
+          <p class="text-stone-600">No reviews yet. Be the first to share your experience!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT + MAP -->
+<section id="contact" class="py-24">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-12 reveal">
+      <span class="font-script text-2xl text-blush-500">visit us</span>
+      <h2 class="font-display text-4xl md:text-5xl font-bold mt-2 text-stone-800">
+        Let's Get You <span class="text-gradient">Glowing</span>
+      </h2>
+      <div class="divider my-6"></div>
+      <p class="text-stone-600 max-w-2xl mx-auto">
+        Reach out to book your appointment or just say hi. We're located in the heart of Karachi and would love to welcome you.
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-10">
+      <!-- Contact info + form -->
+      <div class="reveal space-y-6">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <a href="tel:+923001234567" class="p-5 rounded-2xl bg-white border border-blush-100 hover:shadow-lg transition group">
+            <div class="w-12 h-12 rounded-xl bg-blush-100 group-hover:bg-blush-500 transition flex items-center justify-center mb-3">
+              <i data-lucide="phone" class="w-6 h-6 text-blush-500 group-hover:text-white transition"></i>
+            </div>
+            <div class="text-xs text-stone-500 uppercase tracking-wider">Call Us</div>
+            <div class="font-semibold text-stone-800 mt-1">+92 300 1234567</div>
+          </a>
+          <a href="https://wa.me/923001234567" target="_blank" rel="noopener" class="p-5 rounded-2xl bg-white border border-blush-100 hover:shadow-lg transition group">
+            <div class="w-12 h-12 rounded-xl bg-blush-100 group-hover:bg-blush-500 transition flex items-center justify-center mb-3">
+              <i data-lucide="message-circle" class="w-6 h-6 text-blush-500 group-hover:text-white transition"></i>
+            </div>
+            <div class="text-xs text-stone-500 uppercase tracking-wider">WhatsApp</div>
+            <div class="font-semibold text-stone-800 mt-1">+92 300 1234567</div>
+          </a>
+          <a href="mailto:hello@blushrush.pk" class="p-5 rounded-2xl bg-white border border-blush-100 hover:shadow-lg transition group">
+            <div class="w-12 h-12 rounded-xl bg-blush-100 group-hover:bg-blush-500 transition flex items-center justify-center mb-3">
+              <i data-lucide="mail" class="w-6 h-6 text-blush-500 group-hover:text-white transition"></i>
+            </div>
+            <div class="text-xs text-stone-500 uppercase tracking-wider">Email</div>
+            <div class="font-semibold text-stone-800 mt-1 text-sm">hello@blushrush.pk</div>
+          </a>
+          <div class="p-5 rounded-2xl bg-white border border-blush-100">
+            <div class="w-12 h-12 rounded-xl bg-blush-100 flex items-center justify-center mb-3">
+              <i data-lucide="map-pin" class="w-6 h-6 text-blush-500"></i>
+            </div>
+            <div class="text-xs text-stone-500 uppercase tracking-wider">Location</div>
+            <div class="font-semibold text-stone-800 mt-1 text-sm">Main Tariq Road, Karachi</div>
+          </div>
+        </div>
+
+        <form class="bg-white p-6 rounded-2xl border border-blush-100 space-y-4" onsubmit="event.preventDefault(); alert('Thank you! We will contact you shortly.'); this.reset();">
+          <h3 class="font-display text-xl font-bold text-stone-800">Quick Booking Request</h3>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <input required type="text" placeholder="Your Name" class="px-4 py-3 rounded-xl border border-blush-100 bg-blush-50/40 focus:outline-none focus:ring-2 focus:ring-blush-300 focus:bg-white"/>
+            <input required type="tel" placeholder="Phone Number" class="px-4 py-3 rounded-xl border border-blush-100 bg-blush-50/40 focus:outline-none focus:ring-2 focus:ring-blush-300 focus:bg-white"/>
+          </div>
+          <select required class="w-full px-4 py-3 rounded-xl border border-blush-100 bg-blush-50/40 focus:outline-none focus:ring-2 focus:ring-blush-300 focus:bg-white">
+            <option value="">Select a service</option>
+            <option>Bridal Makeover</option>
+            <option>Party Makeup</option>
+            <option>Hair Styling</option>
+            <option>Hair Color</option>
+            <option>Facials & Skincare</option>
+            <option>Mani-Pedi & Nails</option>
+            <option>Threading & Waxing</option>
+            <option>Other</option>
+          </select>
+          <textarea rows="3" placeholder="Preferred date / message..." class="w-full px-4 py-3 rounded-xl border border-blush-100 bg-blush-50/40 focus:outline-none focus:ring-2 focus:ring-blush-300 focus:bg-white resize-none"></textarea>
+          <button class="btn-glow w-full bg-gradient-to-r from-blush-500 to-blush-400 text-white py-3.5 rounded-xl font-medium shadow-lg">
+            Request Appointment
+          </button>
+        </form>
+      </div>
+
+      <!-- Map -->
+      <div class="reveal">
+        <div class="rounded-3xl overflow-hidden shadow-2xl border-8 border-white h-full min-h-[400px]">
+          <iframe
+            title="Blush Rush Beauty Salon Location, Karachi"
+            src="https://www.google.com/maps?q=Tariq+Road,+Karachi,+Pakistan&output=embed"
+            width="100%"
+            height="100%"
+            style="border:0; min-height:500px;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <a href="https://www.google.com/maps?q=Tariq+Road,+Karachi,+Pakistan" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-4 text-blush-600 font-medium hover:gap-3 transition-all">
+          Get Directions <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-stone-900 text-stone-300 pt-16 pb-6">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-10">
+    <div class="md:col-span-2">
+      <div class="flex items-center gap-2 mb-4">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-blush-400 to-blush-600 flex items-center justify-center text-white font-display text-xl">B</div>
+        <div>
+          <div class="font-display text-2xl text-white font-bold">Blush Rush</div>
+          <div class="text-[10px] tracking-[0.25em] text-blush-300 uppercase">Beauty Salon · Karachi</div>
+        </div>
+      </div>
+      <p class="text-sm text-stone-400 leading-relaxed max-w-md">
+        A premium beauty studio in Karachi specializing in bridal makeup, hair styling, skincare, and personalized beauty experiences for every woman.
+      </p>
+      <div class="flex gap-3 mt-5">
+        <a href="#" aria-label="Instagram" class="w-10 h-10 rounded-full bg-stone-800 hover:bg-blush-500 transition flex items-center justify-center"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+        <a href="#" aria-label="Facebook" class="w-10 h-10 rounded-full bg-stone-800 hover:bg-blush-500 transition flex items-center justify-center"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+        <a href="https://wa.me/923001234567" aria-label="WhatsApp" class="w-10 h-10 rounded-full bg-stone-800 hover:bg-blush-500 transition flex items-center justify-center"><i data-lucide="message-circle" class="w-4 h-4"></i></a>
+        <a href="https://tiktok.com" aria-label="TikTok" class="w-10 h-10 rounded-full bg-stone-800 hover:bg-blush-500 transition flex items-center justify-center"><i data-lucide="music-2" class="w-4 h-4"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4 class="font-display text-white font-bold mb-4">Quick Links</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#about" class="hover:text-blush-300 transition">About Us</a></li>
+        <li><a href="#services" class="hover:text-blush-300 transition">Services</a></li>
+        <li><a href="#reviews" class="hover:text-blush-300 transition">Reviews</a></li>
+        <li><a href="#contact" class="hover:text-blush-300 transition">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-display text-white font-bold mb-4">Visit Us</h4>
+      <ul class="space-y-3 text-sm text-stone-400">
+        <li class="flex gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-blush-400 flex-shrink-0 mt-0.5"></i> Main Tariq Road, Karachi, Pakistan</li>
+        <li class="flex gap-2"><i data-lucide="phone" class="w-4 h-4 text-blush-400 flex-shrink-0 mt-0.5"></i> +92 300 1234567</li>
+        <li class="flex gap-2"><i data-lucide="clock" class="w-4 h-4 text-blush-400 flex-shrink-0 mt-0.5"></i> 11:00 AM — 9:00 PM (Daily)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-stone-800 mt-12 pt-6 text-center text-xs text-stone-500">
+    © <span id="year"></span> Blush Rush Beauty Salon, Karachi · All rights reserved.
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/923001234567" target="_blank" rel="noopener" aria-label="WhatsApp"
+   class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center shadow-2xl pulse-ring">
+  <i data-lucide="message-circle" class="w-7 h-7"></i>
+</a>
+
+<script>
+  // Icons init
+  lucide.createIcons();
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Mobile menu
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+  // Navbar scroll style
+  const nav = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 30) nav.classList.add('shadow-md');
+    else nav.classList.remove('shadow-md');
+  });
+
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Floating petals generator
+  const petalsContainer = document.getElementById('petals');
+  for (let i = 0; i < 14; i++) {
+    const p = document.createElement('span');
+    p.className = 'petal';
+    p.style.left = Math.random() * 100 + '%';
+    p.style.animationDuration = (8 + Math.random() * 12) + 's';
+    p.style.animationDelay = (Math.random() * 10) + 's';
+    p.style.transform = `scale(${0.6 + Math.random() * 1.2})`;
+    petalsContainer.appendChild(p);
+  }
+
+  /* ------------- REVIEW SYSTEM (real-time, localStorage) ------------- */
+  const STORAGE_KEY = 'blushrush_reviews';
+  const reviewsList = document.getElementById('reviewsList');
+  const noReviews = document.getElementById('noReviews');
+  const reviewCount = document.getElementById('reviewCount');
+  const ratingInput = document.getElementById('ratingInput');
+  const form = document.getElementById('reviewForm');
+
+  function getReviews() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || []; }
+    catch { return []; }
+  }
+  function saveReviews(r) { localStorage.setItem(STORAGE_KEY, JSON.stringify(r)); }
+
+  function renderStars(n) {
+    let s = '';
+    for (let i = 1; i <= 5; i++) {
+      s += `<svg class="w-4 h-4 ${i <= n ? 'fill-blush-500 text-blush-500' : 'text-stone-300'}" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>`;
+    }
+    return `<div class="flex">${s}</div>`;
+  }
+
+  function timeAgo(date) {
+    const s = Math.floor((Date.now() - date) / 1000);
+    if (s < 60) return 'just now';
+    if (s < 3600) return Math.floor(s/60) + 'm ago';
+    if (s < 86400) return Math.floor(s/3600) + 'h ago';
+    if (s < 604800) return Math.floor(s/86400) + 'd ago';
+    return new Date(date).toLocaleDateString();
+  }
+
+  function renderReviews() {
+    const data = getReviews().sort((a,b) => b.date - a.date);
+    reviewsList.innerHTML = '';
+    if (!data.length) {
+      noReviews.classList.remove('hidden');
+      reviewCount.textContent = '';
+      return;
+    }
+    noReviews.classList.add('hidden');
+    reviewCount.textContent = `${data.length} review${data.length > 1 ? 's' : ''}`;
+    data.forEach(r => {
+      const initials = r.name.split(' ').map(w => w[0]).join('').substring(0,2).toUpperCase();
+      const div = document.createElement('div');
+      div.className = 'bg-white p-5 rounded-2xl shadow-sm border border-blush-100 hover:shadow-md transition';
+      div.innerHTML = `
+        <div class="flex items-start gap-3">
+          <div class="w-11 h-11 rounded-full bg-gradient-to-br from-blush-400 to-blush-600 text-white font-display font-bold flex items-center justify-center flex-shrink-0">${initials}</div>
+          <div class="flex-1 min-w-0">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <div class="font-semibold text-stone-800">${escapeHtml(r.name)}</div>
+              <div class="text-xs text-stone-400">${timeAgo(r.date)}</div>
+            </div>
+            ${renderStars(r.rating)}
+            <p class="text-sm text-stone-600 mt-2 leading-relaxed">${escapeHtml(r.message)}</p>
+          </div>
+        </div>
+      `;
+      reviewsList.appendChild(div);
+    });
+  }
+
+  function escapeHtml(t){return t.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+
+  // Star rating interaction
+  const stars = ratingInput.querySelectorAll('.star-input');
+  function paintStars(val) {
+    stars.forEach(s => {
+      const v = parseInt(s.dataset.value);
+      if (v <= val) { s.classList.add('fill-blush-500','text-blush-500'); s.classList.remove('text-stone-300'); s.setAttribute('fill','currentColor'); }
+      else { s.classList.remove('fill-blush-500','text-blush-500'); s.classList.add('text-stone-300'); s.removeAttribute('fill'); }
+    });
+  }
+  stars.forEach(s => {
+    s.addEventListener('mouseenter', () => paintStars(parseInt(s.dataset.value)));
+    s.addEventListener('click', () => {
+      ratingInput.dataset.rating = s.dataset.value;
+      paintStars(parseInt(s.dataset.value));
+    });
+  });
+  ratingInput.addEventListener('mouseleave', () => paintStars(parseInt(ratingInput.dataset.rating)));
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const fd = new FormData(form);
+    const rating = parseInt(ratingInput.dataset.rating);
+    if (!rating) { alert('Please select a star rating.'); return; }
+    const review = {
+      name: fd.get('name').trim(),
+      message: fd.get('message').trim(),
+      rating,
+      date: Date.now()
+    };
+    const all = getReviews();
+    all.push(review);
+    saveReviews(all);
+    form.reset();
+    ratingInput.dataset.rating = '0';
+    paintStars(0);
+    renderReviews();
+
+    // Toast
+    const toast = document.createElement('div');
+    toast.className = 'fixed top-24 right-6 z-50 bg-white border border-blush-200 px-5 py-3 rounded-xl shadow-2xl flex items-center gap-3 animate-bounce';
+    toast.innerHTML = `<div class="w-8 h-8 rounded-full bg-blush-500 text-white flex items-center justify-center">✓</div><div class="text-sm text-stone-700">Thanks for your review!</div>`;
+    document.body.appendChild(toast);
+    setTimeout(() => toast.remove(), 2800);
+  });
+
+  renderReviews();
+
+  // Re-init icons after dynamic content
+  lucide.createIcons();
+</script>
+</body>
+</html>
